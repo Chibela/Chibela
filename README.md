@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/profile-hero.webp" alt="Chibela Changwe — Software Engineering · Artificial Intelligence — Computer Science at Grambling State University — avatar coding at dual monitors" width="100%">
+  <img src="assets/profile-hero.webp" alt="Software Engineering · Artificial Intelligence — Computer Science at Grambling State University — avatar coding at dual monitors" width="100%">
 </p>
 
 <p align="center">
