@@ -24,13 +24,13 @@ I live by the belief that there is always room for improvement.
 ## Featured projects
 
 <details>
-  <summary><img src="assets/projects/folder-cover.webp" alt="Project Files — open or close the folder to explore four featured projects" width="100%"></summary>
+  <summary><b>Open / close project folder</b><br><img src="assets/projects/folder-cover.webp" alt="Project Files — open or close the folder to explore four featured projects" width="100%"></summary>
 
   <table>
     <tr>
       <td width="50%" valign="top">
-        <a href="https://job-me-rho.vercel.app/"><img src="assets/projects/jobme.webp" alt="JobMe 3D interview center — open live demo" width="100%"></a>
-        <p><b><a href="https://job-me-rho.vercel.app/">JobMe</a></b></p>
+        <a href="https://github.com/Ccleveland09ner/JobMe"><img src="assets/projects/jobme.webp" alt="JobMe 3D interview center — open repository" width="100%"></a>
+        <p><b><a href="https://github.com/Ccleveland09ner/JobMe">JobMe</a></b> · <a href="https://job-me-rho.vercel.app/">Live demo</a></p>
         <p>AI mock interviews with résumé-tailored questions, adaptive follow-ups, structured scoring, and an immersive 3D interview room.</p>
         <code>Next.js</code> <code>TypeScript</code> <code>Gemini</code> <code>Supabase</code> <code>Three.js</code>
       </td>
