@@ -90,11 +90,11 @@ I live by the belief that there is always room for improvement.
 Let's build something meaningful.</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cchangwe101"><img src="assets/social/linkedin.svg" alt="Connect on LinkedIn" width="15" height="15"></a>
+  <a href="https://www.linkedin.com/in/cchangwe101"><img src="assets/social/linkedin.svg" alt="Connect on LinkedIn" width="30" height="30"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/Chibela?tab=repositories"><img src="assets/social/github.svg" alt="Explore my GitHub repositories" width="15" height="15"></a>
+  <a href="https://github.com/Chibela?tab=repositories"><img src="assets/social/github.svg" alt="Explore my GitHub repositories" width="30" height="30"></a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/changwe0630/"><img src="assets/social/instagram.svg" alt="Follow me on Instagram" width="15" height="15"></a>
+  <a href="https://www.instagram.com/changwe0630/"><img src="assets/social/instagram.svg" alt="Follow me on Instagram" width="30" height="30"></a>
   &nbsp;&nbsp;
-  <a href="mailto:chibelachangwe2023@gmail.com"><img src="assets/social/gmail.svg" alt="Email me" width="15" height="15"></a>
+  <a href="mailto:chibelachangwe2023@gmail.com"><img src="assets/social/gmail.svg" alt="Email me" width="30" height="30"></a>
 </p>
