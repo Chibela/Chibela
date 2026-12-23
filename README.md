@@ -2,44 +2,94 @@
   <img src="assets/profile-banner.svg" alt="Chibela Changwe — Software Engineering and Artificial Intelligence — Computer Science at Grambling State University" width="100%">
 </p>
 
+<p align="center">
+  <img src="assets/typing-intro.svg" alt="Welcome to my corner of 1s &amp; 0s. Turning ideas into software. Always room for improvement." width="100%">
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/cchangwe101"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"></a>
+  <a href="https://github.com/Chibela?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20code-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories"></a>
+</p>
+
 ## About me
 
-I'm a Computer Science student at Grambling State University, originally from Zambia, with an interest in software engineering and artificial intelligence. I'm driven by the desire to not only understand technology but also play an active role in shaping its future.
+I'm **Chibela Changwe**, a Computer Science student at Grambling State University, originally from Zambia. I'm interested in software engineering and artificial intelligence, and I enjoy turning ideas into real products while exploring unfamiliar technologies.
 
-I enjoy taking ideas from concept to implementation, exploring unfamiliar technologies, and building solutions that address meaningful problems. I'm currently deepening my technical expertise and looking for opportunities to learn, contribute, and grow.
+I live by the belief that there is always room for improvement.
+
+- Currently deepening my software engineering and AI expertise through hands-on development.
+- Interested in building technology that solves meaningful problems.
+- Involved in student leadership, undergraduate research and community service.
 
 ## Featured projects
 
-| Project | What I built |
-| :--- | :--- |
-| **[JobMe](https://job-me-rho.vercel.app/)** | An AI-powered mock interview platform with résumé-tailored adaptive questions, structured feedback, and an interactive 3D interview environment. <br> `Next.js` `TypeScript` `Gemini` `Supabase` `Three.js` |
-| **[Unmask](https://github.com/Wanjavwa/Unmask)** | A deepfake image detection project exploring more equitable detection across skin tones. <br> `Python` `PyTorch` `FastAPI` `OpenCV` |
-| **[ClimateHub](https://github.com/Chibela/ClimateHub)** | A community platform for climate awareness and action, featuring discussion posts, educational flashcards, and quizzes. <br> `React` `JavaScript` `Supabase` |
-| **[WeatherDash](https://github.com/Chibela/Weather_App)** | A responsive weather analytics dashboard with city-based forecasts, interactive charts, and detailed weather insights. <br> `React` `Weatherbit API` `Recharts` |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://job-me-rho.vercel.app/"><img src="assets/project-jobme.svg" alt="JobMe — open the live AI mock interview demo" width="100%"></a>
+      <p>AI mock interviews with résumé-tailored questions, adaptive follow-ups, structured scoring, and a 3D interview room.</p>
+      <code>Next.js</code> <code>TypeScript</code> <code>Gemini</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Wanjavwa/Unmask"><img src="assets/project-unmask.svg" alt="Unmask — view the deepfake detection repository" width="100%"></a>
+      <p>Deepfake image detection with a focus on improving representation and detection across skin tones.</p>
+      <code>Python</code> <code>PyTorch</code> <code>FastAPI</code> <code>OpenCV</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Chibela/ClimateHub"><img src="assets/project-climatehub.svg" alt="ClimateHub — view the climate community repository" width="100%"></a>
+      <p>A community platform for climate awareness, discussion, educational flashcards, and quizzes.</p>
+      <code>React</code> <code>JavaScript</code> <code>Supabase</code>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Chibela/Weather_App"><img src="assets/project-weatherdash.svg" alt="WeatherDash — view the weather dashboard repository" width="100%"></a>
+      <p>City-based weather forecasts with interactive charts, detailed insights, and live weather data.</p>
+      <code>React</code> <code>Weatherbit API</code> <code>Recharts</code>
+    </td>
+  </tr>
+</table>
 
-## Technical skills
+<details>
+  <summary><b>See projects in action</b></summary>
+  <p align="center"><a href="https://github.com/Wanjavwa/Unmask"><img src="https://raw.githubusercontent.com/Wanjavwa/Unmask/main/public/walkthroughdemo1.gif" alt="Unmask project walkthrough" width="47%"></a> <a href="https://github.com/Chibela/Weather_App"><img src="https://raw.githubusercontent.com/Chibela/Weather_App/main/public/walkthrough6.gif" alt="WeatherDash project walkthrough" width="47%"></a></p>
+</details>
 
-**Languages**  
-`Python` `Java` `JavaScript` `TypeScript` `SQL` `HTML` `CSS`
+<p align="center"><a href="https://github.com/Chibela?tab=repositories">Explore all my repositories →</a></p>
 
-**Frameworks and libraries**  
-`React` `Next.js` `FastAPI` `Flask` `PyTorch` `Three.js` `OpenCV`
+## Technologies I work with
 
-**Data and cloud**  
-`PostgreSQL` `Supabase` `REST APIs`
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nextjs,fastapi,flask,pytorch,threejs,opencv,postgres,supabase,git,github,vite,figma&amp;perline=10" alt="Python, Java, JavaScript, TypeScript, HTML, CSS, React, Next.js, FastAPI, Flask, PyTorch, Three.js, OpenCV, PostgreSQL, Supabase, Git, GitHub, Vite and Figma" width="100%">
+</p>
 
-**Developer tools**  
-`Git` `GitHub` `Vite` `Figma` `Jupyter Notebook`
+| Languages | Frameworks &amp; libraries | Data &amp; tools |
+| :--- | :--- | :--- |
+| Python, Java, JavaScript, TypeScript, SQL, HTML/CSS | React, Next.js, FastAPI, Flask, PyTorch, Three.js, OpenCV | PostgreSQL, Supabase, REST APIs, Git, GitHub, Vite, Figma, Jupyter Notebook |
+
+## My GitHub journey
+
+<p align="center">
+  <a href="https://github.com/Chibela"><img src="https://github-stats-extended.vercel.app/api?username=Chibela&amp;show_icons=true&amp;hide_rank=true&amp;bg_color=0d1117&amp;title_color=68d28c&amp;text_color=c9d1d9&amp;icon_color=43b86b&amp;hide_border=true&amp;card_width=440" alt="GitHub activity stats for Chibela" width="49%"></a>
+  <a href="https://github.com/Chibela?tab=repositories"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Chibela&amp;layout=compact&amp;bg_color=0d1117&amp;title_color=68d28c&amp;text_color=c9d1d9&amp;hide_border=true&amp;card_width=440&amp;langs_count=8" alt="Most-used languages in public GitHub repositories" width="49%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Chibela"><img src="https://streak-stats.demolab.com/?user=Chibela&amp;theme=dark&amp;hide_border=true&amp;background=0d1117&amp;ring=43b86b&amp;fire=68d28c&amp;currStreakLabel=68d28c" alt="GitHub contribution streak for Chibela" width="70%"></a>
+</p>
+
+<p align="center"><sub>Language statistics describe repository code, not proficiency. <a href="https://github.com/Chibela">View my GitHub contribution activity.</a></sub></p>
 
 ## Beyond the code
 
-- Sophomore Class Secretary, Student Government Association
+- Sophomore Class Secretary — Student Government Association
 - Earl Lester Cole Honors College
 - CodePath Intermediate Web Development — Honors
 - LS-LAMP Undergraduate Research
 
 ---
 
-I'm open to collaborating on meaningful projects and connecting with people in software engineering and AI.
+<p align="center"><b>Thanks for visiting my corner of the digital world.</b><br>
+Let's build something meaningful.</p>
 
-[Explore my repositories →](https://github.com/Chibela?tab=repositories)
+<p align="center"><a href="https://www.linkedin.com/in/cchangwe101">Connect with me on LinkedIn</a></p>
