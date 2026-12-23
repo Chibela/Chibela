@@ -6,15 +6,6 @@
   <img src="assets/typing-intro.svg" alt="Welcome to my corner of 1s &amp; 0s. Turning ideas into software. Always room for improvement." width="100%">
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/cchangwe101"><img src="assets/social/linkedin.svg" alt="Connect on LinkedIn" width="44" height="44"></a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Chibela?tab=repositories"><img src="assets/social/github.svg" alt="Explore my GitHub repositories" width="44" height="44"></a>
-  &nbsp;&nbsp;
-  <a href="https://www.instagram.com/changwe0630/"><img src="assets/social/instagram.svg" alt="Follow me on Instagram" width="44" height="44"></a>
-  &nbsp;&nbsp;
-  <a href="mailto:chibelachangwe2023@gmail.com"><img src="assets/social/gmail.svg" alt="Email me" width="44" height="44"></a>
-</p>
 
 ## About me
 
