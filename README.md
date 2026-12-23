@@ -23,36 +23,41 @@ I live by the belief that there is always room for improvement.
 
 ## Featured projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://job-me-rho.vercel.app/"><img src="assets/project-jobme.svg" alt="JobMe — open the live AI mock interview demo" width="100%"></a>
-      <p>AI mock interviews with résumé-tailored questions, adaptive follow-ups, structured scoring, and a 3D interview room.</p>
-      <code>Next.js</code> <code>TypeScript</code> <code>Gemini</code> <code>Supabase</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Wanjavwa/Unmask"><img src="assets/project-unmask.svg" alt="Unmask — view the deepfake detection repository" width="100%"></a>
-      <p>Deepfake image detection with a focus on improving representation and detection across skin tones.</p>
-      <code>Python</code> <code>PyTorch</code> <code>FastAPI</code> <code>OpenCV</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Chibela/ClimateHub"><img src="assets/project-climatehub.svg" alt="ClimateHub — view the climate community repository" width="100%"></a>
-      <p>A community platform for climate awareness, discussion, educational flashcards, and quizzes.</p>
-      <code>React</code> <code>JavaScript</code> <code>Supabase</code>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/Chibela/Weather_App"><img src="assets/project-weatherdash.svg" alt="WeatherDash — view the weather dashboard repository" width="100%"></a>
-      <p>City-based weather forecasts with interactive charts, detailed insights, and live weather data.</p>
-      <code>React</code> <code>Weatherbit API</code> <code>Recharts</code>
-    </td>
-  </tr>
-</table>
-
 <details>
-  <summary><b>See projects in action</b></summary>
-  <p align="center"><a href="https://github.com/Wanjavwa/Unmask"><img src="https://raw.githubusercontent.com/Wanjavwa/Unmask/main/public/walkthroughdemo1.gif" alt="Unmask project walkthrough" width="47%"></a> <a href="https://github.com/Chibela/Weather_App"><img src="https://raw.githubusercontent.com/Chibela/Weather_App/main/public/walkthrough6.gif" alt="WeatherDash project walkthrough" width="47%"></a></p>
+  <summary><img src="assets/projects/folder-cover.webp" alt="Project Files — open or close the folder to explore four featured projects" width="100%"></summary>
+
+  <table>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://job-me-rho.vercel.app/"><img src="assets/projects/jobme.webp" alt="JobMe 3D interview center — open live demo" width="100%"></a>
+        <p><b><a href="https://job-me-rho.vercel.app/">JobMe</a></b></p>
+        <p>AI mock interviews with résumé-tailored questions, adaptive follow-ups, structured scoring, and an immersive 3D interview room.</p>
+        <code>Next.js</code> <code>TypeScript</code> <code>Gemini</code> <code>Supabase</code> <code>Three.js</code>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/Wanjavwa/Unmask"><img src="assets/projects/unmask.webp" alt="Unmask media verification interface — open repository" width="100%"></a>
+        <p><b><a href="https://github.com/Wanjavwa/Unmask">Unmask</a></b></p>
+        <p>Deepfake image detection with a focus on improving representation and detection across skin tones.</p>
+        <code>Python</code> <code>PyTorch</code> <code>FastAPI</code> <code>OpenCV</code>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%" valign="top">
+        <a href="https://github.com/Chibela/ClimateHub"><img src="assets/projects/climatehub.webp" alt="ClimateHub landing page — open repository" width="100%"></a>
+        <p><b><a href="https://github.com/Chibela/ClimateHub">ClimateHub</a></b></p>
+        <p>A community platform for climate awareness, discussion, educational flashcards, and quizzes.</p>
+        <code>React</code> <code>JavaScript</code> <code>Supabase</code>
+      </td>
+      <td width="50%" valign="top">
+        <a href="https://github.com/Chibela/Weather_App"><img src="assets/projects/weatherdash.webp" alt="WeatherDash forecast and temperature trend dashboard — open repository" width="100%"></a>
+        <p><b><a href="https://github.com/Chibela/Weather_App">WeatherDash</a></b></p>
+        <p>City-based weather forecasts with interactive charts, detailed insights, and live weather data.</p>
+        <code>React</code> <code>Weatherbit API</code> <code>Recharts</code>
+      </td>
+    </tr>
+  </table>
+
+  <p align="center"><a href="https://github.com/Wanjavwa/Unmask/blob/main/public/walkthroughdemo1.gif">Watch Unmask walkthrough</a> · <a href="https://github.com/Chibela/Weather_App/blob/main/public/walkthrough6.gif">Watch WeatherDash walkthrough</a></p>
 </details>
 
 <p align="center"><a href="https://github.com/Chibela?tab=repositories">Explore all my repositories →</a></p>
