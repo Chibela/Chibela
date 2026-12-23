@@ -61,7 +61,7 @@ I live by the belief that there is always room for improvement.
 ## Technologies I work with
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css,react,nextjs,fastapi,flask,pytorch,threejs,opencv,postgres,supabase,git,github,vite,figma&amp;perline=10" alt="Python, Java, JavaScript, TypeScript, HTML, CSS, React, Next.js, FastAPI, Flask, PyTorch, Three.js, OpenCV, PostgreSQL, Supabase, Git, GitHub, Vite and Figma" width="100%">
+  <img src="assets/floating-skills.svg" alt="Floating technology icons: Python, React, TypeScript, JavaScript, Next.js, PyTorch, Supabase, Java, FastAPI, PostgreSQL, Git, GitHub, Vite, Figma, HTML, CSS, Flask, Three.js and OpenCV" width="100%">
 </p>
 
 | Languages | Frameworks &amp; libraries | Data &amp; tools |
