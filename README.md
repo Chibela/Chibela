@@ -7,8 +7,13 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/cchangwe101"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="Connect on LinkedIn"></a>
-  <a href="https://github.com/Chibela?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Explore%20my%20code-238636?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Explore my repositories"></a>
+  <a href="https://www.linkedin.com/in/cchangwe101"><img src="assets/social/linkedin.svg" alt="Connect on LinkedIn" width="44" height="44"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Chibela?tab=repositories"><img src="assets/social/github.svg" alt="Explore my GitHub repositories" width="44" height="44"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/changwe0630/"><img src="assets/social/instagram.svg" alt="Follow me on Instagram" width="44" height="44"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:chibelachangwe2023@gmail.com"><img src="assets/social/gmail.svg" alt="Email me" width="44" height="44"></a>
 </p>
 
 ## About me
@@ -93,4 +98,12 @@ I live by the belief that there is always room for improvement.
 <p align="center"><b>Thanks for visiting my corner of the digital world.</b><br>
 Let's build something meaningful.</p>
 
-<p align="center"><a href="https://www.linkedin.com/in/cchangwe101">Connect with me on LinkedIn</a></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/cchangwe101"><img src="assets/social/linkedin.svg" alt="Connect on LinkedIn" width="44" height="44"></a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/Chibela?tab=repositories"><img src="assets/social/github.svg" alt="Explore my GitHub repositories" width="44" height="44"></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/changwe0630/"><img src="assets/social/instagram.svg" alt="Follow me on Instagram" width="44" height="44"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:chibelachangwe2023@gmail.com"><img src="assets/social/gmail.svg" alt="Email me" width="44" height="44"></a>
+</p>
